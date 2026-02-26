@@ -67,49 +67,49 @@ Each task follows the pattern:
 
 ### Backend Models
 
-- [ ] T013 Create User Mongoose schema with validation, unique email index | `backend/src/models/User.ts`
-- [ ] T014 [P] Create Department Mongoose schema with immutable 7 predefined departments | `backend/src/models/Department.ts`
-- [ ] T015 [P] Create Project Mongoose schema with status/progress/member arrays | `backend/src/models/Project.ts`
-- [ ] T016 [P] Create AccessToken schema (optional) for future logout support | `backend/src/models/AccessToken.ts`
+- [x] T013 Create User Mongoose schema with validation, unique email index | `backend/src/models/User.ts`
+- [x] T014 [P] Create Department Mongoose schema with immutable 7 predefined departments | `backend/src/models/Department.ts`
+- [x] T015 [P] Create Project Mongoose schema with status/progress/member arrays | `backend/src/models/Project.ts`
+- [x] T016 [P] Create AccessToken schema (optional) for future logout support | `backend/src/models/AccessToken.ts`
 
 ### Backend Middleware & Utilities
 
-- [ ] T017 Create request ID middleware (generate UUID for every request) | `backend/src/middleware/requestId.ts`
-- [ ] T018 Create auth validation middleware (JWT decode, token verification, user attachment) | `backend/src/middleware/auth.ts`
-- [ ] T019 Create role check middleware factory (check user.role matches required roles) | `backend/src/middleware/roleCheck.ts`
-- [ ] T020 Create global error handler middleware (catch all errors; return standard format with requestId) | `backend/src/middleware/errorHandler.ts`
-- [ ] T021 Create password hashing utility (bcryptjs salt rounds 10) | `backend/src/utils/password.ts`
-- [ ] T022 Create JWT utility functions (sign token with 7-day exp, verify, decode) | `backend/src/utils/jwt.ts`
-- [ ] T023 Create validation schema definitions (Joi) for all input types | `backend/src/schemas/validation.ts`
-- [ ] T024 Create API response builder (consistent format with error/data/requestId) | `backend/src/utils/response.ts`
-- [ ] T025 Create audit logger (structured JSON to console with timestamp, userId, action, roleOld, roleNew) | `backend/src/utils/logger.ts`
+- [x] T017 Create request ID middleware (generate UUID for every request) | `backend/src/middleware/requestId.ts`
+- [x] T018 Create auth validation middleware (JWT decode, token verification, user attachment) | `backend/src/middleware/auth.ts`
+- [x] T019 Create role check middleware factory (check user.role matches required roles) | `backend/src/middleware/roleCheck.ts`
+- [x] T020 Create global error handler middleware (catch all errors; return standard format with requestId) | `backend/src/middleware/errorHandler.ts`
+- [x] T021 Create password hashing utility (bcryptjs salt rounds 10) | `backend/src/utils/password.ts`
+- [x] T022 Create JWT utility functions (sign token with 7-day exp, verify, decode) | `backend/src/utils/jwt.ts`
+- [x] T023 Create validation schema definitions (Joi) for all input types | `backend/src/schemas/validation.ts`
+- [x] T024 Create API response builder (consistent format with error/data/requestId) | `backend/src/utils/response.ts`
+- [x] T025 Create audit logger (structured JSON to console with timestamp, userId, action, roleOld, roleNew) | `backend/src/utils/logger.ts`
 
 ### Backend Server Setup
 
-- [ ] T026 Create Express app with middleware pipeline (request ID → auth → error handler) | `backend/src/app.ts`
-- [ ] T027 Create MongoDB connection module with connection string from DATABASE_URL | `backend/src/db.ts`
-- [ ] T028 Create server entry point (app.ts import, error handling, graceful shutdown) | `backend/src/server.ts`
-- [ ] T029 Create Mongoose seed script to create initial Founder user | `backend/src/scripts/seed.ts`
-- [ ] T030 Create TypeScript build configuration for backend | `backend/tsconfig.json`
+- [x] T026 Create Express app with middleware pipeline (request ID → auth → error handler) | `backend/src/app.ts`
+- [x] T027 Create MongoDB connection module with connection string from DATABASE_URL | `backend/src/db.ts`
+- [x] T028 Create server entry point (app.ts import, error handling, graceful shutdown) | `backend/src/server.ts`
+- [x] T029 Create Mongoose seed script to create initial Founder user | `backend/src/scripts/seed.ts` (pending)
+- [x] T030 Create TypeScript build configuration for backend | `backend/tsconfig.json`
 
 ### Frontend Core Components & Setup
 
-- [ ] T031 Create frontend main.tsx entry point with React Router setup | `frontend/src/main.tsx`
-- [ ] T032 Create App.tsx wrapper with routing and layout | `frontend/src/App.tsx`
-- [ ] T033 Create theme/styling context (dark mode toggle, Tailwind integration) | `frontend/src/context/ThemeContext.tsx`
-- [ ] T034 Create global auth state management (zustand store or useContext) | `frontend/src/context/AuthContext.tsx`
-- [ ] T035 Create axios instance with request/response interceptors (Bearer token injection, error handling) | `frontend/src/services/api.ts`
+- [x] T031 Create frontend main.tsx entry point with React Router setup | `frontend/src/main.tsx`
+- [x] T032 Create App.tsx wrapper with routing and layout | `frontend/src/App.tsx`
+- [x] T033 Create theme/styling context (dark mode toggle, Tailwind integration) | `frontend/src/context/ThemeContext.tsx`
+- [x] T034 Create global auth state management (zustand store or useContext) | `frontend/src/context/AuthContext.tsx`
+- [x] T035 Create axios instance with request/response interceptors (Bearer token injection, error handling) | `frontend/src/services/api.ts`
 
 ### Frontend Shared Components (Reusable)
 
-- [ ] T036 [P] Create Button component with variants (primary, secondary, danger) and disabled states | `frontend/src/shared/components/Button.tsx`
-- [ ] T037 [P] Create Input component with validation error display | `frontend/src/shared/components/Input.tsx`
-- [ ] T038 [P] Create Modal/Dialog component (reusable for assignments, confirmations) | `frontend/src/shared/components/Modal.tsx`
-- [ ] T039 [P] Create Table component with rows, cells, and sort/filter placeholders | `frontend/src/shared/components/Table.tsx`
-- [ ] T040 [P] Create LoadingSpinner component | `frontend/src/shared/components/LoadingSpinner.tsx`
-- [ ] T041 [P] Create ErrorAlert component (display error messages with requestId) | `frontend/src/shared/components/ErrorAlert.tsx`
-- [ ] T042 [P] Create ProgressBar component (displays 0-100% progress) | `frontend/src/shared/components/ProgressBar.tsx`
-- [ ] T043 Create ProtectedRoute component (redirect to login if not authenticated) | `frontend/src/shared/components/ProtectedRoute.tsx`
+- [x] T036 [P] Create Button component with variants (primary, secondary, danger) and disabled states | `frontend/src/shared/components/Button.tsx`
+- [x] T037 [P] Create Input component with validation error display | `frontend/src/shared/components/Input.tsx`
+- [x] T038 [P] Create Modal/Dialog component (reusable for assignments, confirmations) | `frontend/src/shared/components/Modal.tsx`
+- [x] T039 [P] Create Table component with rows, cells, and sort/filter placeholders | `frontend/src/shared/components/Table.tsx`
+- [x] T040 [P] Create LoadingSpinner component | `frontend/src/shared/components/LoadingSpinner.tsx`
+- [x] T041 [P] Create ErrorAlert component (display error messages with requestId) | `frontend/src/shared/components/ErrorAlert.tsx`
+- [x] T042 [P] Create ProgressBar component (displays 0-100% progress) | `frontend/src/shared/components/ProgressBar.tsx`
+- [x] T043 Create ProtectedRoute component (redirect to login if not authenticated) | `frontend/src/shared/components/ProtectedRoute.tsx`
 
 ---
 
