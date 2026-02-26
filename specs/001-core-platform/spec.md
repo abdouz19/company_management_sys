@@ -125,7 +125,7 @@ Users can filter projects by Status (planning / active / completed) and see prog
 
 - **FR-001**: System MUST accept signup requests with Name, Email, Password, and optional Department
 - **FR-002**: System MUST validate Email uniqueness and reject duplicate email registrations with error message
-- **FR-003**: System MUST validate password strength (minimum requirements TBD at implementation phase) and reject weak passwords
+- **FR-003**: System MUST validate password strength (minimum 8 characters, at least 1 uppercase letter, at least 1 number) and reject weak passwords
 - **FR-004**: System MUST accept login requests with Email and Password and return a Bearer token on successful authentication
 - **FR-005**: System MUST reject login with "Invalid credentials" for incorrect Email or Password (do not distinguish which field failed)
 - **FR-006**: System MUST validate Bearer token on every API request and return 401 Unauthorized if token is missing, expired, or invalid
@@ -162,7 +162,8 @@ Users can filter projects by Status (planning / active / completed) and see prog
 
 - **FR-026**: System MUST validate all user input (no SQL injection, XSS, or common attack vectors)
 - **FR-027**: System MUST prevent cascading issues if a member is deleted (remove from projects, departments, etc.)
-- **FR-028**: System MUST log all role-change and deletion operations for audit purposes
+- **FR-028**: System MUST log all role-change and deletion operations in structured JSON format to console/file with fields: timestamp, userId, action, roleOld, roleNew
+- **FR-029**: System MUST return error responses in format: `{ error: string, code: string, requestId: string, timestamp: string, details?: Array<{ field?: string, message: string }> }` for debugging and field-level validation feedback
 
 ### Key Entities *(include if feature involves data)*
 
@@ -195,3 +196,14 @@ Users can filter projects by Status (planning / active / completed) and see prog
 - Bearer tokens are valid for 7 days before requiring re-login
 - System prevents deletion of the last Founder; deletion attempts are blocked with an error message
 - API responses always follow the format: `{ error?: string, code?: string, data?: unknown }` per constitution
+- **Data Scale**: Initial launch targets <100 users, <50 projects, avg 5 members per project; further scale optimizations deferred to later phases
+- **Password Strength**: Minimum 8 characters with at least 1 uppercase letter and 1 number requirement enforced at signup and password changes
+
+## Clarifications
+
+### Session 2026-02-26
+
+- Q1: What is the expected scale for the system at launch and in 12 months? → A: Small (<100 users, <50 projects, 5 avg members/project)
+- Q2: What password strength requirements should be enforced? → A: Minimum 8 chars + 1 uppercase + 1 number
+- Q3: What observability/logging structure is required for audit compliance? → A: Structured JSON logs (timestamp, userId, action, roleOld, roleNew) to console/file
+- Q4: How much detail should error responses include? → A: Rich format with request ID, timestamp, and field-level errors (FR-029 added)
