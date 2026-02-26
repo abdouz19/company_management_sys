@@ -40,20 +40,22 @@ Each task follows the pattern:
 
 **Accept When**: Both backend and frontend run locally; npm start works for both; TypeScript configs pass strict checks
 
+✅ **PHASE 0 COMPLETE** (2026-02-26): All dependencies installed, configs created, both projects verified with npm run build
+
 ### Setup Tasks
 
-- [ ] T001 Initialize backend project structure with package.json, tsconfig.json, .env template | `backend/package.json`, `backend/tsconfig.json`
-- [ ] T002 Install backend core dependencies (express, mongoose, jsonwebtoken, bcryptjs, joi) | `backend/package.json`
-- [ ] T003 Install backend dev dependencies (@types/node, typescript, ts-node, nodemon, eslint, prettier) | `backend/package.json`
-- [ ] T004 [P] Initialize frontend project structure with package.json, tsconfig files, vite.config.ts | `frontend/package.json`, `frontend/vite.config.ts`
-- [ ] T005 [P] Install frontend core dependencies (react, react-dom, react-router-dom, axios, zustand) | `frontend/package.json`
-- [ ] T006 [P] Install frontend dev dependencies (@types/react, typescript, vite, tailwindcss, eslint, prettier) | `frontend/package.json`
-- [ ] T007 Configure ESLint and Prettier for backend (strict TypeScript rules) | `backend/.eslintrc.json`, `backend/.prettierrc.json`
-- [ ] T008 Configure ESLint and Prettier for frontend (React + TypeScript) | `frontend/.eslintrc.json`, `frontend/.prettierrc.json`
-- [ ] T009 Setup Tailwind CSS configuration in frontend | `frontend/tailwind.config.js`, `frontend/src/index.css`
-- [ ] T010 Create .env.example files for backend and frontend | `backend/.env.example`, `frontend/.env.example`
-- [ ] T011 Create backend npm scripts (dev, build, start, lint) | `backend/package.json`
-- [ ] T012 Create frontend npm scripts (dev, build, preview, lint) | `frontend/package.json`
+- [x] T001 Initialize backend project structure with package.json, tsconfig.json, .env template | `backend/package.json`, `backend/tsconfig.json`
+- [x] T002 Install backend core dependencies (express, mongoose, jsonwebtoken, bcryptjs, joi) | `backend/package.json`
+- [x] T003 Install backend dev dependencies (@types/node, typescript, ts-node, nodemon, eslint, prettier) | `backend/package.json`
+- [x] T004 [P] Initialize frontend project structure with package.json, tsconfig files, vite.config.ts | `frontend/package.json`, `frontend/vite.config.ts`
+- [x] T005 [P] Install frontend core dependencies (react, react-dom, react-router-dom, axios, zustand) | `frontend/package.json`
+- [x] T006 [P] Install frontend dev dependencies (@types/react, typescript, vite, tailwindcss, eslint, prettier) | `frontend/package.json`
+- [x] T007 Configure ESLint and Prettier for backend (strict TypeScript rules) | `backend/.eslintrc.json`, `backend/.prettierrc.json`
+- [x] T008 Configure ESLint and Prettier for frontend (React + TypeScript) | `frontend/.eslintrc.json`, `frontend/.prettierrc.json`
+- [x] T009 Setup Tailwind CSS configuration in frontend | `frontend/tailwind.config.js`, `frontend/src/index.css`
+- [x] T010 Create .env.example files for backend and frontend | `backend/.env.example`, `frontend/.env.example`
+- [x] T011 Create backend npm scripts (dev, build, start, lint) | `backend/package.json`
+- [x] T012 Create frontend npm scripts (dev, build, preview, lint) | `frontend/package.json`
 
 ---
 
