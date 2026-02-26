@@ -104,7 +104,6 @@ Users can filter projects by Status (planning / active / completed) and see prog
 2. **Given** a Founder or General Manager, **When** they view the Projects list, **Then** all projects are visible by default and can be filtered
 3. **Given** a Worker, **When** they access the dashboard, **Then** they see a "My Projects" widget showing only assigned projects with their current Progress
 4. **Given** a project with Progress at 50%, **When** any user views that project, **Then** the Progress bar displays at 50% and updates in real-time across all concurrent sessions (eventual consistency acceptable)
-5. **Given** a Founder or General Manager viewing project metrics, **When** they select a date range, **Then** they can see Progress history (or project status over time)
 
 ---
 
@@ -207,3 +206,4 @@ Users can filter projects by Status (planning / active / completed) and see prog
 - Q2: What password strength requirements should be enforced? → A: Minimum 8 chars + 1 uppercase + 1 number
 - Q3: What observability/logging structure is required for audit compliance? → A: Structured JSON logs (timestamp, userId, action, roleOld, roleNew) to console/file
 - Q4: How much detail should error responses include? → A: Rich format with request ID, timestamp, and field-level errors (FR-029 added)
+- Q5: Progress tracking—should we store historical progress snapshots or only current progress? → A: Store only current progress (0–100%); no versioning in v1.0; progress history deferred to Phase 2 backlog
