@@ -7,6 +7,7 @@ export interface IUser extends Document {
   passwordHash: string;
   role: 'Founder' | 'General Manager' | 'Worker';
   departmentId?: mongoose.Types.ObjectId;
+  ownedProjectId?: mongoose.Types.ObjectId;
   createdAt: Date;
   updatedAt: Date;
   lastLogin?: Date;
@@ -50,6 +51,11 @@ const userSchema = new Schema<IUser>(
       ref: 'Department',
       default: null,
     },
+    ownedProjectId: {
+      type: Schema.Types.ObjectId,
+      ref: 'Project',
+      default: null,
+    },
     lastLogin: {
       type: Date,
       default: null,
@@ -61,9 +67,9 @@ const userSchema = new Schema<IUser>(
 );
 
 // Indexes for performance
-userSchema.index({ email: 1 }, { unique: true });
 userSchema.index({ role: 1 });
 userSchema.index({ departmentId: 1 });
+userSchema.index({ ownedProjectId: 1 }, { sparse: true });
 userSchema.index({ createdAt: -1 });
 
 export const User = mongoose.model<IUser>('User', userSchema);

@@ -127,21 +127,21 @@ Each task follows the pattern:
 
 ### Backend - Registration
 
-- [ ] T044 [US1] Implement POST /auth/signup route with Joi validation | `backend/src/api/routes/auth.ts`
-- [ ] T045 [US1] Implement AuthService.signup() with email uniqueness check, password hashing, user creation | `backend/src/services/AuthService.ts`
-- [ ] T046 [US1] Implement password strength validation in AuthService | `backend/src/services/AuthService.ts`
-- [ ] T047 [US1] Add signup endpoint to Express app | `backend/src/app.ts`
-- [ ] T048 [US1] Create response type for signup (userId, name, email, role, departmentId, createdAt) | `backend/src/types/auth.ts`
+- [x] T044 [US1] Implement POST /auth/signup route with Joi validation | `backend/src/api/routes/auth.ts`
+- [x] T045 [US1] Implement AuthService.signup() with email uniqueness check, password hashing, user creation | `backend/src/services/AuthService.ts`
+- [x] T046 [US1] Implement password strength validation in AuthService | `backend/src/services/AuthService.ts`
+- [x] T047 [US1] Add signup endpoint to Express app | `backend/src/app.ts`
+- [x] T048 [US1] Create response type for signup (userId, name, email, role, departmentId, createdAt) | `backend/src/types/auth.ts`
 
 ### Frontend - Registration UI
 
-- [ ] T049 [US1] Create SignupPage component with form layout | `frontend/src/features/auth/pages/SignupPage.tsx`
-- [ ] T050 [US1] Create SignupForm component with Name/Email/Password/Department fields | `frontend/src/features/auth/components/SignupForm.tsx`
-- [ ] T051 [US1] Create useSignup hook (handle form state, validation, API call) | `frontend/src/features/auth/hooks/useSignup.ts`
-- [ ] T052 [US1] Create frontend AuthService.signup() method (call POST /auth/signup) | `frontend/src/features/auth/services/AuthService.ts`
-- [ ] T053 [US1] Create Auth types (User, SignupRequest, SignupResponse) | `frontend/src/features/auth/types/Auth.ts`
-- [ ] T054 [US1] Wire SignupPage into App routing at /signup | `frontend/src/App.tsx`
-- [ ] T055 [US1] Add client-side password strength validator (show feedback in real-time) | `frontend/src/features/auth/utils/passwordValidator.ts`, `frontend/src/features/auth/components/PasswordStrengthIndicator.tsx`
+- [x] T049 [US1] Create SignupPage component with form layout | `frontend/src/features/auth/pages/SignupPage.tsx`
+- [x] T050 [US1] Create SignupForm component with Name/Email/Password/Department fields | `frontend/src/features/auth/components/SignupForm.tsx`
+- [x] T051 [US1] Create useSignup hook (handle form state, validation, API call) | `frontend/src/features/auth/hooks/useSignup.ts`
+- [x] T052 [US1] Create frontend AuthService.signup() method (call POST /auth/signup) | `frontend/src/features/auth/services/AuthService.ts`
+- [x] T053 [US1] Create Auth types (User, SignupRequest, SignupResponse) | `frontend/src/features/auth/types/Auth.ts`
+- [x] T054 [US1] Wire SignupPage into App routing at /signup | `frontend/src/App.tsx`
+- [x] T055 [US1] Add client-side password strength validator (show feedback in real-time) | `frontend/src/features/auth/utils/passwordValidator.ts`, `frontend/src/features/auth/components/PasswordStrengthIndicator.tsx`
 
 ---
 
@@ -160,23 +160,23 @@ Each task follows the pattern:
 
 ### Backend - Authentication
 
-- [ ] T056 [US2] Implement POST /auth/login route with Joi validation | `backend/src/api/routes/auth.ts`
-- [ ] T057 [US2] Implement AuthService.login() with email lookup, password comparison, JWT generation | `backend/src/services/AuthService.ts`
-- [ ] T058 [US2] Create JWT token generation with 7-day expiration | `backend/src/utils/jwt.ts`
-- [ ] T059 [US2] Add login endpoint to Express app | `backend/src/app.ts`
-- [ ] T060 [US2] Create response type for login (accessToken, expiresIn, user object) | `backend/src/types/auth.ts`
+- [x] T056 [US2] Implement POST /auth/login route with Joi validation | `backend/src/api/routes/auth.ts`
+- [x] T057 [US2] Implement AuthService.login() with email lookup, password comparison, JWT generation | `backend/src/services/AuthService.ts`
+- [x] T058 [US2] Create JWT token generation with 7-day expiration | `backend/src/utils/jwt.ts`
+- [x] T059 [US2] Add login endpoint to Express app | `backend/src/app.ts`
+- [x] T060 [US2] Create response type for login (accessToken, expiresIn, user object) | `backend/src/types/auth.ts`
 
 ### Frontend - Authentication UI
 
-- [ ] T061 [US2] Create LoginPage component with form layout | `frontend/src/features/auth/pages/LoginPage.tsx`
-- [ ] T062 [US2] Create LoginForm component with Email/Password fields | `frontend/src/features/auth/components/LoginForm.tsx`
-- [ ] T063 [US2] Create useLogin hook (form state, API call, token storage) | `frontend/src/features/auth/hooks/useLogin.ts`
-- [ ] T064 [US2] Create frontend AuthService.login() method (POST /auth/login, store token) | `frontend/src/features/auth/services/AuthService.ts`
-- [ ] T065 [US2] Setup axios interceptor to inject Bearer token in Authorization header | `frontend/src/services/api.ts`
-- [ ] T066 [US2] Wire LoginPage into App routing at /login | `frontend/src/App.tsx`
-- [ ] T067 [US2] Create useAuth hook for accessing logged-in user state globally | `frontend/src/features/auth/hooks/useAuth.ts`
-- [ ] T068 [US2] Implement token storage in localStorage (or sessionStorage) | `frontend/src/services/tokenStorage.ts`
-- [ ] T069 [US2] Wire auth state loading on app startup (check localStorage for existing token) | `frontend/src/App.tsx`
+- [x] T061 [US2] Create LoginPage component with form layout | `frontend/src/features/auth/pages/LoginPage.tsx`
+- [x] T062 [US2] Create LoginForm component with Email/Password fields | `frontend/src/features/auth/components/LoginForm.tsx`
+- [x] T063 [US2] Create useLogin hook (form state, API call, token storage) | `frontend/src/features/auth/hooks/useLogin.ts`
+- [x] T064 [US2] Create frontend AuthService.login() method (POST /auth/login, store token) | `frontend/src/features/auth/services/AuthService.ts`
+- [x] T065 [US2] Setup axios interceptor to inject Bearer token in Authorization header | `frontend/src/services/api.ts`
+- [x] T066 [US2] Wire LoginPage into App routing at /login | `frontend/src/App.tsx`
+- [x] T067 [US2] Create useAuth hook for accessing logged-in user state globally | `frontend/src/features/auth/hooks/useAuth.ts`
+- [x] T068 [US2] Implement token storage in localStorage (or sessionStorage) | `frontend/src/services/tokenStorage.ts`
+- [x] T069 [US2] Wire auth state loading on app startup (check localStorage for existing token) | `frontend/src/App.tsx`
 
 ---
 
@@ -194,26 +194,26 @@ Each task follows the pattern:
 
 ### Backend - Departments
 
-- [ ] T070 [P] [US3] Implement GET /departments route (role-based: Founder/GM see all, Worker sees assigned only) | `backend/src/api/routes/departments.ts`
-- [ ] T071 [P] [US3] Implement POST /departments/:id/assign route (assign member to department, Founder/GM only) | `backend/src/api/routes/departments.ts`
-- [ ] T072 [P] [US3] Implement DELETE /departments/:id/members/:userId route (unassign member, Founder/GM only) | `backend/src/api/routes/departments.ts`
-- [ ] T073 [US3] Implement DepartmentService.listDepartments() with member count aggregation | `backend/src/services/DepartmentService.ts`
-- [ ] T074 [US3] Implement DepartmentService.assignMember() with validation | `backend/src/services/DepartmentService.ts`
-- [ ] T075 [US3] Implement DepartmentService.unassignMember() | `backend/src/services/DepartmentService.ts`
-- [ ] T076 [US3] Add RBAC checks in routes (Founder/GM only for mutations) | `backend/src/api/routes/departments.ts`
-- [ ] T077 [US3] Create types (Department, AssignmentRequest, etc.) | `backend/src/types/department.ts`
-- [ ] T078 [US3] Add department routes to Express app | `backend/src/app.ts`
+- [x] T070 [P] [US3] Implement GET /departments route (role-based: Founder/GM see all, Worker sees assigned only) | `backend/src/api/routes/departments.ts`
+- [x] T071 [P] [US3] Implement POST /departments/:id/assign route (assign member to department, Founder/GM only) | `backend/src/api/routes/departments.ts`
+- [x] T072 [P] [US3] Implement DELETE /departments/:id/members/:userId route (unassign member, Founder/GM only) | `backend/src/api/routes/departments.ts`
+- [x] T073 [US3] Implement DepartmentService.listDepartments() with member count aggregation | `backend/src/services/DepartmentService.ts`
+- [x] T074 [US3] Implement DepartmentService.assignMember() with validation | `backend/src/services/DepartmentService.ts`
+- [x] T075 [US3] Implement DepartmentService.unassignMember() | `backend/src/services/DepartmentService.ts`
+- [x] T076 [US3] Add RBAC checks in routes (Founder/GM only for mutations) | `backend/src/api/routes/departments.ts`
+- [x] T077 [US3] Create types (Department, AssignmentRequest, etc.) | `backend/src/types/department.ts`
+- [x] T078 [US3] Add department routes to Express app | `backend/src/app.ts`
 
 ### Frontend - Departments UI
 
-- [ ] T079 [P] [US3] Create DepartmentsPage component layout | `frontend/src/features/departments/pages/DepartmentsPage.tsx`
-- [ ] T080 [P] [US3] Create DepartmentList component (table/card view with member counts) | `frontend/src/features/departments/components/DepartmentList.tsx`
-- [ ] T081 [P] [US3] Create AssignMemberModal component (modal to select and assign members) | `frontend/src/features/departments/components/AssignMemberModal.tsx`
-- [ ] T082 [US3] Create useDepartments hook (fetch, assign, unassign) | `frontend/src/features/departments/hooks/useDepartments.ts`
-- [ ] T083 [US3] Create frontend DepartmentService (GET /departments, POST /assign, DELETE /unassign) | `frontend/src/features/departments/services/DepartmentService.ts`
-- [ ] T084 [US3] Create types (Department, AssignmentRequest) | `frontend/src/features/departments/types/Department.ts`
-- [ ] T085 [US3] Wire DepartmentsPage into App routing | `frontend/src/App.tsx`
-- [ ] T086 [US3] Add conditional render: hide assign/unassign buttons for Workers | `frontend/src/features/departments/components/DepartmentList.tsx`
+- [x] T079 [P] [US3] Create DepartmentsPage component layout | `frontend/src/features/departments/pages/DepartmentsPage.tsx`
+- [x] T080 [P] [US3] Create DepartmentList component (table/card view with member counts) | `frontend/src/features/departments/components/DepartmentList.tsx`
+- [x] T081 [P] [US3] Create AssignMemberModal component (modal to select and assign members) | `frontend/src/features/departments/components/AssignMemberModal.tsx`
+- [x] T082 [US3] Create useDepartments hook (fetch, assign, unassign) | `frontend/src/features/departments/hooks/useDepartments.ts`
+- [x] T083 [US3] Create frontend DepartmentService (GET /departments, POST /assign, DELETE /unassign) | `frontend/src/features/departments/services/DepartmentService.ts`
+- [x] T084 [US3] Create types (Department, AssignmentRequest) | `frontend/src/features/departments/types/Department.ts`
+- [x] T085 [US3] Wire DepartmentsPage into App routing | `frontend/src/App.tsx`
+- [x] T086 [US3] Add conditional render: hide assign/unassign buttons for Workers | `frontend/src/features/departments/components/DepartmentList.tsx`
 
 ---
 
@@ -234,33 +234,33 @@ Each task follows the pattern:
 
 ### Backend - Members
 
-- [ ] T087 [P] [US4] Implement GET /members route (Founder/GM see all, Worker forbidden; support search/filter) | `backend/src/api/routes/members.ts`
-- [ ] T088 [P] [US4] Implement POST /members route (add new member, Founder/GM only) | `backend/src/api/routes/members.ts`
-- [ ] T089 [P] [US4] Implement PATCH /members/:userId route (update Name/Email/Role/Department, Founder/GM only) | `backend/src/api/routes/members.ts`
-- [ ] T090 [P] [US4] Implement DELETE /members/:userId route (role hierarchy checks, cascade removal) | `backend/src/api/routes/members.ts`
-- [ ] T091 [US4] Implement MemberService.listMembers() with search/filter support | `backend/src/services/MemberService.ts`
-- [ ] T092 [US4] Implement MemberService.addMember() | `backend/src/services/MemberService.ts`
-- [ ] T093 [US4] Implement MemberService.updateMember() with audit logging (FR-028) | `backend/src/services/MemberService.ts`
-- [ ] T094 [US4] Implement MemberService.deleteMember() with role hierarchy enforcement and cascade | `backend/src/services/MemberService.ts`
-- [ ] T095 [US4] Implement Founder deletion prevention (last Founder check) | `backend/src/services/MemberService.ts`
-- [ ] T096 [US4] Add RBAC middleware to all member routes | `backend/src/api/routes/members.ts`
-- [ ] T097 [US4] Add cascade delete: remove member from all projects | `backend/src/services/MemberService.ts`
-- [ ] T098 [US4] Create types (Member, AddMemberRequest, UpdateMemberRequest) | `backend/src/types/member.ts`
-- [ ] T099 [US4] Add member routes to Express app | `backend/src/app.ts`
+- [x] T087 [P] [US4] Implement GET /members route (Founder/GM see all, Worker forbidden; support search/filter) | `backend/src/api/routes/members.ts`
+- [x] T088 [P] [US4] Implement POST /members route (add new member, Founder/GM only) | `backend/src/api/routes/members.ts`
+- [x] T089 [P] [US4] Implement PATCH /members/:userId route (update Name/Email/Role/Department, Founder/GM only) | `backend/src/api/routes/members.ts`
+- [x] T090 [P] [US4] Implement DELETE /members/:userId route (role hierarchy checks, cascade removal) | `backend/src/api/routes/members.ts`
+- [x] T091 [US4] Implement MemberService.listMembers() with search/filter support | `backend/src/services/MemberService.ts`
+- [x] T092 [US4] Implement MemberService.addMember() | `backend/src/services/MemberService.ts`
+- [x] T093 [US4] Implement MemberService.updateMember() with audit logging (FR-028) | `backend/src/services/MemberService.ts`
+- [x] T094 [US4] Implement MemberService.deleteMember() with role hierarchy enforcement and cascade | `backend/src/services/MemberService.ts`
+- [x] T095 [US4] Implement Founder deletion prevention (last Founder check) | `backend/src/services/MemberService.ts`
+- [x] T096 [US4] Add RBAC middleware to all member routes | `backend/src/api/routes/members.ts`
+- [x] T097 [US4] Add cascade delete: remove member from all projects | `backend/src/services/MemberService.ts`
+- [x] T098 [US4] Create types (Member, AddMemberRequest, UpdateMemberRequest) | `backend/src/types/member.ts`
+- [x] T099 [US4] Add member routes to Express app | `backend/src/app.ts`
 
 ### Frontend - Members UI
 
-- [ ] T100 [P] [US4] Create MembersPage component | `frontend/src/features/members/pages/MembersPage.tsx`
-- [ ] T101 [P] [US4] Create MemberList component (table with Name, Email, Role, Department, Project count) | `frontend/src/features/members/components/MemberList.tsx`
-- [ ] T102 [P] [US4] Create MemberForm component (add/edit form with validation) | `frontend/src/features/members/components/MemberForm.tsx`
-- [ ] T103 [P] [US4] Create MemberDetailModal component (view/edit member details) | `frontend/src/features/members/components/MemberDetailModal.tsx`
-- [ ] T104 [US4] Create useMembers hook (list, add, update, delete, search/filter) | `frontend/src/features/members/hooks/useMembers.ts`
-- [ ] T105 [US4] Create frontend MemberService (CRUD + search/filter) | `frontend/src/features/members/services/MemberService.ts`
-- [ ] T106 [US4] Create types (Member, AddMemberRequest, UpdateMemberRequest) | `frontend/src/features/members/types/Member.ts`
-- [ ] T107 [US4] Wire MembersPage into App routing | `frontend/src/App.tsx`
-- [ ] T108 [US4] Add conditional render: hide add/edit/delete buttons for Workers | `frontend/src/features/members/components/MemberList.tsx`
-- [ ] T109 [US4] Add search/filter UI (Name, Email, Role filters) | `frontend/src/features/members/components/MemberList.tsx`
-- [ ] T110 [US4] Add delete confirmation modal with role hierarchy warning | `frontend/src/features/members/components/DeleteMemberModal.tsx`
+- [x] T100 [P] [US4] Create MembersPage component | `frontend/src/features/members/pages/MembersPage.tsx`
+- [x] T101 [P] [US4] Create MemberList component (table with Name, Email, Role, Department, Project count) | `frontend/src/features/members/components/MemberList.tsx`
+- [x] T102 [P] [US4] Create MemberForm component (add/edit form with validation) | `frontend/src/features/members/components/MemberForm.tsx`
+- [x] T103 [P] [US4] Create MemberDetailModal component (view/edit member details) | `frontend/src/features/members/components/MemberDetailModal.tsx`
+- [x] T104 [US4] Create useMembers hook (list, add, update, delete, search/filter) | `frontend/src/features/members/hooks/useMembers.ts`
+- [x] T105 [US4] Create frontend MemberService (CRUD + search/filter) | `frontend/src/features/members/services/MemberService.ts`
+- [x] T106 [US4] Create types (Member, AddMemberRequest, UpdateMemberRequest) | `frontend/src/features/members/types/Member.ts`
+- [x] T107 [US4] Wire MembersPage into App routing | `frontend/src/App.tsx`
+- [x] T108 [US4] Add conditional render: hide add/edit/delete buttons for Workers | `frontend/src/features/members/components/MemberList.tsx`
+- [x] T109 [US4] Add search/filter UI (Name, Email, Role filters) | `frontend/src/features/members/components/MemberList.tsx`
+- [x] T110 [US4] Add delete confirmation modal with role hierarchy warning | `frontend/src/features/members/components/DeleteMemberModal.tsx`
 
 ---
 
@@ -280,33 +280,33 @@ Each task follows the pattern:
 
 ### Backend - Projects
 
-- [ ] T111 [P] [US5] Implement GET /projects route (role-based: Founder/GM see all, Worker sees assigned only) | `backend/src/api/routes/projects.ts`
-- [ ] T112 [P] [US5] Implement POST /projects route (create new project, Founder/GM only) | `backend/src/api/routes/projects.ts`
-- [ ] T113 [P] [US5] Implement GET /projects/:id route (detail view with member list) | `backend/src/api/routes/projects.ts`
-- [ ] T114 [P] [US5] Implement POST /projects/:id/members route (assign members, Founder/GM only) | `backend/src/api/routes/projects.ts`
-- [ ] T115 [P] [US5] Implement PATCH /projects/:id route (update Progress 0-100, Status, Founder/GM only) | `backend/src/api/routes/projects.ts`
-- [ ] T116 [US5] Implement ProjectService.listProjects() with role-based filtering | `backend/src/services/ProjectService.ts`
-- [ ] T117 [US5] Implement ProjectService.createProject() | `backend/src/services/ProjectService.ts`
-- [ ] T118 [US5] Implement ProjectService.getProjectDetail() | `backend/src/services/ProjectService.ts`
-- [ ] T119 [US5] Implement ProjectService.assignMembers() | `backend/src/services/ProjectService.ts`
-- [ ] T120 [US5] Implement ProjectService.updateProject() (Progress/Status) | `backend/src/services/ProjectService.ts`
-- [ ] T121 [US5] Add RBAC checks for all mutations | `backend/src/api/routes/projects.ts`
-- [ ] T122 [US5] Create types (Project, CreateProjectRequest, UpdateProjectRequest) | `backend/src/types/project.ts`
-- [ ] T123 [US5] Add project routes to Express app | `backend/src/app.ts`
+- [x] T111 [P] [US5] Implement GET /projects route (role-based: Founder/GM see all, Worker sees assigned only) | `backend/src/api/routes/projects.ts`
+- [x] T112 [P] [US5] Implement POST /projects route (create new project, Founder/GM only) | `backend/src/api/routes/projects.ts`
+- [x] T113 [P] [US5] Implement GET /projects/:id route (detail view with member list) | `backend/src/api/routes/projects.ts`
+- [x] T114 [P] [US5] Implement POST /projects/:id/members route (assign members, Founder/GM only) | `backend/src/api/routes/projects.ts`
+- [x] T115 [P] [US5] Implement PATCH /projects/:id route (update Progress 0-100, Status, Founder/GM only) | `backend/src/api/routes/projects.ts`
+- [x] T116 [US5] Implement ProjectService.listProjects() with role-based filtering | `backend/src/services/ProjectService.ts`
+- [x] T117 [US5] Implement ProjectService.createProject() | `backend/src/services/ProjectService.ts`
+- [x] T118 [US5] Implement ProjectService.getProjectDetail() | `backend/src/services/ProjectService.ts`
+- [x] T119 [US5] Implement ProjectService.assignMembers() | `backend/src/services/ProjectService.ts`
+- [x] T120 [US5] Implement ProjectService.updateProject() (Progress/Status) | `backend/src/services/ProjectService.ts`
+- [x] T121 [US5] Add RBAC checks for all mutations | `backend/src/api/routes/projects.ts`
+- [x] T122 [US5] Create types (Project, CreateProjectRequest, UpdateProjectRequest) | `backend/src/types/project.ts`
+- [x] T123 [US5] Add project routes to Express app | `backend/src/app.ts`
 
 ### Frontend - Projects UI
 
-- [ ] T124 [P] [US5] Create ProjectsPage component | `frontend/src/features/projects/pages/ProjectsPage.tsx`
-- [ ] T125 [P] [US5] Create ProjectList component (table/card view with Status, Progress, Member count) | `frontend/src/features/projects/components/ProjectList.tsx`
-- [ ] T126 [P] [US5] Create ProjectForm component (add/edit with Name, Description, Status, Progress fields) | `frontend/src/features/projects/components/ProjectForm.tsx`
-- [ ] T127 [P] [US5] Create ProjectDetailModal component (view details, allow edit if authorized) | `frontend/src/features/projects/components/ProjectDetailModal.tsx`
-- [ ] T128 [US5] Create AssignProjectMembersModal component (modal to select and assign members) | `frontend/src/features/projects/components/AssignProjectMembersModal.tsx`
-- [ ] T129 [US5] Create useProjects hook (list, create, update, assign, delete) | `frontend/src/features/projects/hooks/useProjects.ts`
-- [ ] T130 [US5] Create frontend ProjectService (CRUD + member assignment) | `frontend/src/features/projects/services/ProjectService.ts`
-- [ ] T131 [US5] Create types (Project, CreateProjectRequest, UpdateProjectRequest) | `frontend/src/features/projects/types/Project.ts`
-- [ ] T132 [US5] Wire ProjectsPage into App routing | `frontend/src/App.tsx`
-- [ ] T133 [US5] Add conditional render: hide create/edit buttons for Workers | `frontend/src/features/projects/components/ProjectList.tsx`
-- [ ] T134 [US5] Add ProgressBar display and input field (0-100 slider or number input) | `frontend/src/features/projects/components/ProjectForm.tsx`
+- [x] T124 [P] [US5] Create ProjectsPage component | `frontend/src/features/projects/pages/ProjectsPage.tsx`
+- [x] T125 [P] [US5] Create ProjectList component (table/card view with Status, Progress, Member count) | `frontend/src/features/projects/components/ProjectList.tsx`
+- [x] T126 [P] [US5] Create ProjectForm component (add/edit with Name, Description, Status, Progress fields) | `frontend/src/features/projects/components/ProjectForm.tsx`
+- [x] T127 [P] [US5] Create ProjectDetailModal component (view details, allow edit if authorized) | `frontend/src/features/projects/components/ProjectDetailModal.tsx`
+- [x] T128 [US5] Create AssignProjectMembersModal component (modal to select and assign members) | `frontend/src/features/projects/components/AssignProjectMembersModal.tsx`
+- [x] T129 [US5] Create useProjects hook (list, create, update, assign, delete) | `frontend/src/features/projects/hooks/useProjects.ts`
+- [x] T130 [US5] Create frontend ProjectService (CRUD + member assignment) | `frontend/src/features/projects/services/ProjectService.ts`
+- [x] T131 [US5] Create types (Project, CreateProjectRequest, UpdateProjectRequest) | `frontend/src/features/projects/types/Project.ts`
+- [x] T132 [US5] Wire ProjectsPage into App routing | `frontend/src/App.tsx`
+- [x] T133 [US5] Add conditional render: hide create/edit buttons for Workers | `frontend/src/features/projects/components/ProjectList.tsx`
+- [x] T134 [US5] Add ProgressBar display and input field (0-100 slider or number input) | `frontend/src/features/projects/components/ProjectForm.tsx`
 
 ---
 

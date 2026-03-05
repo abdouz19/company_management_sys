@@ -17,9 +17,9 @@
   the iteration process.
 -->
 
-**Language/Version**: [e.g., Node.js 18+, Python 3.11 or NEEDS CLARIFICATION]  
-**Primary Dependencies**: [e.g., Express, FastAPI, React or NEEDS CLARIFICATION]  
-**Storage**: [if applicable, e.g., MongoDB, PostgreSQL or N/A]  
+**Language/Version**: [e.g., Node.js 18+ or NEEDS CLARIFICATION]  
+**Primary Dependencies**: [e.g., Express, React or NEEDS CLARIFICATION]  
+**Storage**: [if applicable, e.g., MongoDB or N/A]  
 **Target Platform**: [e.g., Web (Node.js), Browser (React), WASM or NEEDS CLARIFICATION]
 **Project Type**: [e.g., web-service/web-app/full-stack or NEEDS CLARIFICATION]  
 **Performance Goals**: [domain-specific, e.g., 1000 req/s, <200ms p95, or NEEDS CLARIFICATION]  

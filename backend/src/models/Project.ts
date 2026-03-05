@@ -7,6 +7,7 @@ export interface IProject extends Document {
   status: 'planning' | 'active' | 'completed';
   progress: number;
   memberIds: mongoose.Types.ObjectId[];
+  ventureleadId?: mongoose.Types.ObjectId;
   createdAt: Date;
   updatedAt: Date;
   completedAt?: Date;
@@ -52,6 +53,11 @@ const projectSchema = new Schema<IProject>(
       ref: 'User',
       default: [],
     },
+    ventureleadId: {
+      type: Schema.Types.ObjectId,
+      ref: 'User',
+      default: null,
+    },
     completedAt: {
       type: Date,
       default: null,
@@ -67,5 +73,6 @@ projectSchema.index({ status: 1 });
 projectSchema.index({ status: 1, createdAt: -1 });
 projectSchema.index({ memberIds: 1 });
 projectSchema.index({ createdAt: -1 });
+projectSchema.index({ ventureleadId: 1 });
 
 export const Project = mongoose.model<IProject>('Project', projectSchema);

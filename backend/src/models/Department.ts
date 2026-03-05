@@ -41,8 +41,8 @@ const departmentSchema = new Schema<IDepartment>(
   }
 );
 
-// Index for name lookup
-departmentSchema.index({ name: 1 }, { unique: true });
+// Index for name lookup removed as it is already defined in the field property
+
 
 export const Department = mongoose.model<IDepartment>(
   'Department',

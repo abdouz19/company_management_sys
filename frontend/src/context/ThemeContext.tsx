@@ -1,4 +1,5 @@
-import React, { createContext, useContext, useState, ReactNode } from 'react';
+import { createContext, useContext, useState, useEffect } from 'react';
+import type { ReactNode } from 'react';
 
 interface ThemeContextType {
   isDarkMode: boolean;
@@ -27,7 +28,7 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
   };
 
   // Set initial dark mode class
-  React.useEffect(() => {
+  useEffect(() => {
     if (isDarkMode) {
       document.documentElement.classList.add('dark');
     } else {

@@ -34,5 +34,6 @@ export function roleCheckMiddleware(
 
 // Convenience exports for common role checks
 export const onlyFounder = roleCheckMiddleware(['Founder']);
+export const onlyGM = roleCheckMiddleware(['General Manager']);
 export const onlyFounderOrGM = roleCheckMiddleware(['Founder', 'General Manager']);
 export const forbidWorker = roleCheckMiddleware(['Founder', 'General Manager']);
